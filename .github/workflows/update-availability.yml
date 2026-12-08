@@ -36,4 +36,5 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add index.html
           git diff --cached --quiet || git commit -m "Auto-update Calendly availability snapshot"
+          git pull --rebase
           git push
